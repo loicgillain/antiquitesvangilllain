@@ -1,0 +1,1 @@
+Guide Netlify CMS: déployez le dossier sur Netlify, activez Identity -> Git Gateway, ouvrez /admin, éditez produits (images vont dans /images). Après édition vous pouvez régénérer data-products.json depuis data_products/*.yml.

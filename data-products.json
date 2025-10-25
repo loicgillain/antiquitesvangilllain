@@ -1,0 +1,67 @@
+[
+  {
+    "id": "p01",
+    "title": "Vase céramique années 50",
+    "price": 220.0,
+    "category": "Céramique",
+    "image": "images/vase.jpg",
+    "description": "Vase en céramique émaillée, belle patine, France, circa 1950.",
+    "dimensions": "H 28 cm x Ø 12 cm",
+    "etat": "Très bon état (micro-rayures)",
+    "epoque": "Années 50"
+  },
+  {
+    "id": "p02",
+    "title": "Lampe brutaliste",
+    "price": sur demande,
+    "category": "Luminaires",
+    "image": "images/lustre.jpg",
+    "description": "Lampe en céramique de terre chammotée brutaliste",
+    "dimensions": "H 45 cm x Ø 40 cm",
+    "etat": "Bon état",
+    "epoque": "Années 60"
+  },
+  {
+    "id": "p03",
+    "title": "Portrait de jeune flamande",
+    "price": 95.0,
+    "category": "Art",
+    "image": "images/gravure.jpg",
+    "description": "Portrait sur panneau de jeune flamande",
+    "dimensions": "30 x 40 cm (cadre)",
+    "etat": "Restauration ancienne",
+    "epoque": "Début XXᵉ"
+  },
+  {
+    "id": "p04",
+    "title": "Série de chats en bois peints par Laurel Burch",
+    "price": 95.0,
+    "category": "Curiosités",
+    "image": "images/curiosites.jpg",
+    "description": "Série de 3 chats en bois peints par Laurel Burch.",
+    "dimensions": "10 x 20 cm",
+    "etat": "Très bon état",
+    "epoque": "Années 70"
+  },
+  {
+    "id": "p05",
+    "title": "Table basse en céramique brutaliste",
+    "price": 350.0,
+    "category": "mobilier",
+    "image": "images/mobilier.jpg",
+    "description": "Table basse en céramique brutaliste signée Dan",
+    "dimensions": "180 x 80 cm",
+    "etat": "Très bon état",
+    "epoque": "Années 70"
+  },
+  {
+    "id": "p06",
+    "title": "Plat Luxval du Val-saint-Lambert",
+    "price": 80.0,
+    "category": "Verreries",
+    "image": "images/verres.jpg",
+    "description": "Plat Luxval moulé-pressé du Val-saint-Lambert",
+    "dimensions": "3 x 40 cm (diamètre)",
+    "etat": "Très bon état",
+    "epoque": "Milieu XXᵉ"
+  }]
